@@ -1,0 +1,27 @@
+{
+  "features": [
+    "hour",
+    "dow",
+    "month",
+    "is_weekend",
+    "is_holiday",
+    "temperature_c",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "load_lag24",
+    "load_lag48",
+    "load_lag168",
+    "load_roll24",
+    "load_roll168"
+  ],
+  "metrics": {
+    "mae_mw": 69.98,
+    "rmse_mw": 88.45,
+    "mape_pct": 1.6,
+    "n_train": 2408,
+    "n_test": 425
+  },
+  "n_estimators": 400
+}
